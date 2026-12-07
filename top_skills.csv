@@ -1,0 +1,19 @@
+role,rank,skill,job_count,total_role_jobs,percentage
+Data Engineer,1,SQL,20,23,86.96
+Data Engineer,2,Python,19,23,82.61
+Data Engineer,3,Databricks,14,23,60.87
+AI Engineer,1,Python,20,25,80.0
+AI Engineer,2,LLM,19,25,76.0
+AI Engineer,3,RAG,12,25,48.0
+Machine Learning Engineer,1,Python,23,30,76.67
+Machine Learning Engineer,2,LLM,19,30,63.33
+Machine Learning Engineer,3,PyTorch,16,30,53.33
+Data Analyst,1,Python,9,10,90.0
+Data Analyst,2,SQL,9,10,90.0
+Data Analyst,3,Excel,3,10,30.0
+Data Scientist,1,Python,16,22,72.73
+Data Scientist,2,Machine Learning,11,22,50.0
+Data Scientist,3,SQL,10,22,45.45
+MLOps Engineer,1,Python,1,1,100.0
+MLOps Engineer,2,Machine Learning,1,1,100.0
+MLOps Engineer,3,LLM,1,1,100.0
